@@ -1,4 +1,4 @@
-﻿# TESS Research
+# TESS Research
 
 An experimental project for investigating the
 capabilities and limitations of existing automated
@@ -41,6 +41,6 @@ pnpm install --frozen-lockfile
 
 ## Research Status
 
-Project foundation verified. Experimental implementation pending. Node.js compatibility warning remains.
+Experimental cases prepared. Formal experiments pending. Node.js compatibility warning remains.
 
 No research conclusions have been established.
