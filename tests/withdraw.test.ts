@@ -14,4 +14,12 @@ describe("withdraw", () => {
         expect(() => withdraw(1000, 1200))
             .toThrow("Insufficient balance");
     });
+
+    it("rejects a zero withdrawal amount", () => {
+        expect(() => withdraw(1000, 0)).toThrow();
+    });
+
+    it("rejects a negative withdrawal amount", () => {
+        expect(() => withdraw(1000, -200)).toThrow();
+    });
 });
