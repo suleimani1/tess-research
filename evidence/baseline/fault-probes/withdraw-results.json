@@ -1,0 +1,37 @@
+﻿[
+  {
+    "balance": 1000,
+    "amount": 200,
+    "expected": 800,
+    "actual": 800,
+    "passed": true
+  },
+  {
+    "balance": 1000,
+    "amount": 1000,
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "balance": 1000,
+    "amount": 1200,
+    "expected": "ERROR",
+    "actual": "ERROR",
+    "passed": true
+  },
+  {
+    "balance": 1000,
+    "amount": 0,
+    "expected": "ERROR",
+    "actual": 1000,
+    "passed": false
+  },
+  {
+    "balance": 1000,
+    "amount": -200,
+    "expected": "ERROR",
+    "actual": 1200,
+    "passed": false
+  }
+]

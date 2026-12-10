@@ -41,6 +41,6 @@ pnpm install --frozen-lockfile
 
 ## Research Status
 
-Experimental cases prepared. Formal experiments pending. Node.js compatibility warning remains.
+Baseline experiments completed. Node.js compatibility resolved. Improved test experiments pending.
 
 No research conclusions have been established.

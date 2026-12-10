@@ -1,0 +1,412 @@
+﻿[
+  {
+    "name": "consistent-each-for",
+    "description": "enforce using `.each` or `.for` consistently",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/consistent-each-for.md"
+  },
+  {
+    "name": "consistent-test-filename",
+    "description": "require test file pattern",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/consistent-test-filename.md"
+  },
+  {
+    "name": "consistent-test-it",
+    "description": "enforce using test or it but not both",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/consistent-test-it.md"
+  },
+  {
+    "name": "consistent-vitest-vi",
+    "description": "enforce using vitest or vi but not both",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/consistent-vitest-vi.md"
+  },
+  {
+    "name": "expect-expect",
+    "description": "enforce having expectation in test body",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/expect-expect.md"
+  },
+  {
+    "name": "hoisted-apis-on-top",
+    "description": "enforce hoisted APIs to be on top of the file",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/hoisted-apis-on-top.md"
+  },
+  {
+    "name": "max-expects",
+    "description": "enforce a maximum number of expect per test",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/max-expects.md"
+  },
+  {
+    "name": "max-nested-describe",
+    "description": "require describe block to be less than set max value or default value",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/max-nested-describe.md"
+  },
+  {
+    "name": "no-alias-methods",
+    "description": "disallow alias methods",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-alias-methods.md"
+  },
+  {
+    "name": "no-commented-out-tests",
+    "description": "disallow commented out tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-commented-out-tests.md"
+  },
+  {
+    "name": "no-conditional-expect",
+    "description": "disallow conditional expects",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-conditional-expect.md"
+  },
+  {
+    "name": "no-conditional-in-test",
+    "description": "disallow conditional tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-conditional-in-test.md"
+  },
+  {
+    "name": "no-conditional-tests",
+    "description": "disallow conditional tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-conditional-tests.md"
+  },
+  {
+    "name": "no-disabled-tests",
+    "description": "disallow disabled tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-disabled-tests.md"
+  },
+  {
+    "name": "no-done-callback",
+    "description": "disallow using a callback in asynchronous tests and hooks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-done-callback.md"
+  },
+  {
+    "name": "no-duplicate-hooks",
+    "description": "disallow duplicate hooks and teardown hooks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-duplicate-hooks.md"
+  },
+  {
+    "name": "no-focused-tests",
+    "description": "disallow focused tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-focused-tests.md"
+  },
+  {
+    "name": "no-hooks",
+    "description": "disallow setup and teardown hooks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-hooks.md"
+  },
+  {
+    "name": "no-identical-title",
+    "description": "disallow identical titles",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-identical-title.md"
+  },
+  {
+    "name": "no-import-node-test",
+    "description": "disallow importing `node:test`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-import-node-test.md"
+  },
+  {
+    "name": "no-importing-vitest-globals",
+    "description": "disallow importing Vitest globals",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-importing-vitest-globals.md"
+  },
+  {
+    "name": "no-interpolation-in-snapshots",
+    "description": "disallow string interpolation in snapshots",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-interpolation-in-snapshots.md"
+  },
+  {
+    "name": "no-large-snapshots",
+    "description": "disallow large snapshots",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-large-snapshots.md"
+  },
+  {
+    "name": "no-mocks-import",
+    "description": "disallow importing from __mocks__ directory",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-mocks-import.md"
+  },
+  {
+    "name": "no-restricted-matchers",
+    "description": "disallow the use of certain matchers",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-restricted-matchers.md"
+  },
+  {
+    "name": "no-restricted-vi-methods",
+    "description": "disallow specific `vi.` methods",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-restricted-vi-methods.md"
+  },
+  {
+    "name": "no-standalone-expect",
+    "description": "disallow using `expect` outside of `it` or `test` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-standalone-expect.md"
+  },
+  {
+    "name": "no-test-prefixes",
+    "description": "disallow using the `f` and `x` prefixes in favour of `.only` and `.skip`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-test-prefixes.md"
+  },
+  {
+    "name": "no-test-return-statement",
+    "description": "disallow return statements in tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-test-return-statement.md"
+  },
+  {
+    "name": "no-unneeded-async-expect-function",
+    "description": "Disallow unnecessary async function wrapper for expected promises",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-unneeded-async-expect-function.md"
+  },
+  {
+    "name": "padding-around-after-all-blocks",
+    "description": "Enforce padding around `afterAll` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-after-all-blocks.md"
+  },
+  {
+    "name": "padding-around-after-each-blocks",
+    "description": "Enforce padding around `afterEach` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-after-each-blocks.md"
+  },
+  {
+    "name": "padding-around-all",
+    "description": "Enforce padding around vitest functions",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-all.md"
+  },
+  {
+    "name": "padding-around-before-all-blocks",
+    "description": "Enforce padding around `beforeAll` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-before-all-blocks.md"
+  },
+  {
+    "name": "padding-around-before-each-blocks",
+    "description": "Enforce padding around `beforeEach` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-before-each-blocks.md"
+  },
+  {
+    "name": "padding-around-describe-blocks",
+    "description": "Enforce padding around `describe` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-describe-blocks.md"
+  },
+  {
+    "name": "padding-around-expect-groups",
+    "description": "Enforce padding around `expect` groups",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-expect-groups.md"
+  },
+  {
+    "name": "padding-around-test-blocks",
+    "description": "Enforce padding around `test` blocks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-test-blocks.md"
+  },
+  {
+    "name": "prefer-called-exactly-once-with",
+    "description": "Prefer `toHaveBeenCalledExactlyOnceWith` over `toHaveBeenCalledOnce` and `toHaveBeenCalledWith`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-called-exactly-once-with.md"
+  },
+  {
+    "name": "prefer-called-once",
+    "description": "enforce using `toBeCalledOnce()` or `toHaveBeenCalledOnce()`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-called-once.md"
+  },
+  {
+    "name": "prefer-called-times",
+    "description": "enforce using `toBeCalledTimes(1)` or `toHaveBeenCalledTimes(1)`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-called-times.md"
+  },
+  {
+    "name": "prefer-called-with",
+    "description": "enforce using `toBeCalledWith()` or `toHaveBeenCalledWith()`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-called-with.md"
+  },
+  {
+    "name": "prefer-comparison-matcher",
+    "description": "enforce using the built-in comparison matchers",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-comparison-matcher.md"
+  },
+  {
+    "name": "prefer-describe-function-title",
+    "description": "enforce using a function as a describe title over an equivalent string",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-describe-function-title.md"
+  },
+  {
+    "name": "prefer-each",
+    "description": "enforce using `each` rather than manual loops",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-each.md"
+  },
+  {
+    "name": "prefer-equality-matcher",
+    "description": "enforce using the built-in equality matchers",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-equality-matcher.md"
+  },
+  {
+    "name": "prefer-expect-assertions",
+    "description": "enforce using expect assertions instead of callbacks",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-expect-assertions.md"
+  },
+  {
+    "name": "prefer-expect-resolves",
+    "description": "enforce using `expect().resolves` over `expect(await ...)` syntax",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-expect-resolves.md"
+  },
+  {
+    "name": "prefer-expect-type-of",
+    "description": "enforce using `expect(...).toBeTypeOf(...)` instead of `expect(typeof ...).toBe(...)`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-expect-type-of.md"
+  },
+  {
+    "name": "prefer-hooks-in-order",
+    "description": "enforce having hooks in consistent order",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-hooks-in-order.md"
+  },
+  {
+    "name": "prefer-hooks-on-top",
+    "description": "enforce having hooks before any test cases",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-hooks-on-top.md"
+  },
+  {
+    "name": "prefer-import-in-mock",
+    "description": "prefer dynamic import in mock",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-import-in-mock.md"
+  },
+  {
+    "name": "prefer-importing-vitest-globals",
+    "description": "enforce importing Vitest globals",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-importing-vitest-globals.md"
+  },
+  {
+    "name": "prefer-lowercase-title",
+    "description": "enforce lowercase titles",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-lowercase-title.md"
+  },
+  {
+    "name": "prefer-mock-promise-shorthand",
+    "description": "enforce mock resolved/rejected shorthands for promises",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-mock-promise-shorthand.md"
+  },
+  {
+    "name": "prefer-mock-return-shorthand",
+    "description": "Prefer mock return shorthands",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-mock-return-shorthand.md"
+  },
+  {
+    "name": "prefer-snapshot-hint",
+    "description": "enforce including a hint with external snapshots",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-snapshot-hint.md"
+  },
+  {
+    "name": "prefer-spy-on",
+    "description": "enforce using `vi.spyOn`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-spy-on.md"
+  },
+  {
+    "name": "prefer-strict-boolean-matchers",
+    "description": "enforce using `toBe(true)` and `toBe(false)` over matchers that coerce types to boolean",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-strict-boolean-matchers.md"
+  },
+  {
+    "name": "prefer-strict-equal",
+    "description": "enforce strict equal over equal",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-strict-equal.md"
+  },
+  {
+    "name": "prefer-to-be-falsy",
+    "description": "enforce using toBeFalsy()",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-be-falsy.md"
+  },
+  {
+    "name": "prefer-to-be-object",
+    "description": "enforce using toBeObject()",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-be-object.md"
+  },
+  {
+    "name": "prefer-to-be-truthy",
+    "description": "enforce using `toBeTruthy`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-be-truthy.md"
+  },
+  {
+    "name": "prefer-to-be",
+    "description": "enforce using toBe()",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-be.md"
+  },
+  {
+    "name": "prefer-to-contain",
+    "description": "enforce using toContain()",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-contain.md"
+  },
+  {
+    "name": "prefer-to-have-been-called-times",
+    "description": "Suggest using `toHaveBeenCalledTimes()`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-have-been-called-times.md"
+  },
+  {
+    "name": "prefer-to-have-length",
+    "description": "enforce using toHaveLength()",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-to-have-length.md"
+  },
+  {
+    "name": "prefer-todo",
+    "description": "enforce using `test.todo`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-todo.md"
+  },
+  {
+    "name": "prefer-vi-mocked",
+    "description": "require `vi.mocked()` over `fn as Mock`",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-vi-mocked.md"
+  },
+  {
+    "name": "require-awaited-expect-poll",
+    "description": "ensure that every `expect.poll` call is awaited",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-awaited-expect-poll.md"
+  },
+  {
+    "name": "require-hook",
+    "description": "require setup and teardown to be within a hook",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-hook.md"
+  },
+  {
+    "name": "require-local-test-context-for-concurrent-snapshots",
+    "description": "require local Test Context for concurrent snapshot tests",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-local-test-context-for-concurrent-snapshots.md"
+  },
+  {
+    "name": "require-mock-type-parameters",
+    "description": "enforce using type parameters with vitest mock functions",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-mock-type-parameters.md"
+  },
+  {
+    "name": "require-test-timeout",
+    "description": "require tests to declare a timeout",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-test-timeout.md"
+  },
+  {
+    "name": "require-to-throw-message",
+    "description": "require toThrow() to be called with an error message",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-to-throw-message.md"
+  },
+  {
+    "name": "require-top-level-describe",
+    "description": "enforce that all tests are in a top-level describe",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-top-level-describe.md"
+  },
+  {
+    "name": "unbound-method",
+    "description": "enforce unbound methods are called with their expected scope",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/unbound-method.md"
+  },
+  {
+    "name": "valid-describe-callback",
+    "description": "enforce valid describe callback",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-describe-callback.md"
+  },
+  {
+    "name": "valid-expect-in-promise",
+    "description": "require promises that have expectations in their chain to be valid",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-expect-in-promise.md"
+  },
+  {
+    "name": "valid-expect",
+    "description": "enforce valid `expect()` usage",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-expect.md"
+  },
+  {
+    "name": "valid-title",
+    "description": "enforce valid titles",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-title.md"
+  },
+  {
+    "name": "warn-todo",
+    "description": "disallow `.todo` usage",
+    "url": "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/warn-todo.md"
+  }
+]

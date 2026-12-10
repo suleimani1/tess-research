@@ -33,3 +33,17 @@ tess-research@0.1.0 C:\Users\selem\Desktop\projects\tess-research (PRIVATE)
 - Some dependencies require Node.js 22.18.0 or newer within the 22.x series.
 - All smoke tests currently pass on Node.js 22.17.1.
 - Node.js compatibility must be resolved before formal experiments.
+
+## Batch 3 Compatibility Resolution
+
+A portable Node.js 22.18.0 installation was used.
+
+The original global Node.js installation was preserved.
+
+Dependency engine verification reported:
+No incompatible packages found.
+
+TypeScript compilation and baseline experiments completed.
+
+The exact experimental environment and configurations
+are preserved under evidence/baseline/environment.
