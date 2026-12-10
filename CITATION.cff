@@ -1,0 +1,19 @@
+﻿cff-version: 1.2.0
+message: "If you use this research, please cite it using the following information."
+title: "TESS Research: Experimental Investigation of Automated Test Effectiveness"
+type: software
+authors:
+  - family-names: Ramadhani
+    given-names: Selemani Jumaa
+    affiliation: University of Dodoma
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+keywords:
+  - software testing
+  - test effectiveness
+  - mutation testing
+  - static analysis
+  - boundary value analysis
+  - TypeScript
+  - JavaScript
