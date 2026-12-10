@@ -162,3 +162,134 @@ existing tools or prove the academic novelty of TESS.
 
 Improved tests and repeated experiments are required
 to evaluate the proposed improvements.
+
+## Improved Experimental Results
+
+The original test suites were improved using manually
+derived recommendations based on the documented requirements.
+
+### Mutation Score Comparison
+
+| Experiment | Baseline | Improved | Change (pp) |
+|---|---:|---:|---:|
+| EXP-01 | 0% | 100% | +100 |
+| EXP-02 | 0% | 100% | +100 |
+| EXP-03 | 50% | 100% | +50 |
+| EXP-04 | 80% | 100% | +20 |
+| EXP-05 | 50% | 100% | +50 |
+
+For EXP-01 through EXP-05:
+
+- Baseline: 13 of 29 mutants killed.
+- Improved: 29 of 29 mutants killed.
+- Baseline mutation score: 44.83%.
+- Improved mutation score: 100%.
+- Improvement: 55.17 percentage points.
+
+Production code and mutation sets remained unchanged
+for these five experiments.
+
+### Coverage Results
+
+All improved experimental functions achieved 100%
+statement, branch, function and line coverage.
+
+The username validation function improved from
+66.66% statement coverage to 100%.
+
+### Test Execution
+
+The original experimental suite contained 13 tests.
+The improved experimental suite contained 29 tests.
+
+All 29 improved experimental tests passed after
+correcting the withdrawal implementation.
+
+Three smoke tests also passed.
+
+### Static Analysis Results
+
+Recommended ESLint violations decreased from two to zero.
+
+Extended ESLint reported 32 assertion-count violations,
+including three smoke test violations.
+
+The increased number of assertion-count violations
+reflects the increased number of tests without explicit
+assertion-count declarations.
+
+It does not demonstrate reduced test effectiveness.
+
+### Existing Implementation Defect
+
+The withdrawal function originally achieved 100%
+coverage and a 100% mutation score.
+
+Adding zero and negative withdrawal tests exposed
+the existing missing validation defect.
+
+Before correcting the implementation:
+
+- Three withdrawal tests passed.
+- Two withdrawal tests failed.
+
+After correcting the implementation:
+
+- All five withdrawal tests passed.
+- All five independent runtime probe cases passed.
+
+### Withdrawal Mutation Results
+
+The corrected withdrawal function generated 14 mutants.
+
+- Killed: 13.
+- Survived: 1.
+- Mutation score: 92.86%.
+
+The remaining mutant replaces the validation error
+message with an empty string.
+
+The tests verify that an error occurs but do not
+require a specific error message.
+
+The documented requirement does not specify the
+exact error message.
+
+The surviving mutant is therefore not necessarily
+a violation of the documented functional requirement.
+
+Withdrawal mutation scores are not directly comparable
+because the production implementation changed.
+
+### Overall Improved Mutation Results
+
+Including smoke tests:
+
+- Total mutants: 45.
+- Killed: 44.
+- Survived: 1.
+- Mutation score: 97.78%.
+
+Excluding smoke tests:
+
+- Total mutants: 43.
+- Killed: 42.
+- Survived: 1.
+- Mutation score: 97.67%.
+
+### Interpretation
+
+The experimental results demonstrate that meaningful
+assertions, boundary testing and input category
+exploration can improve test effectiveness.
+
+They also demonstrate that complete coverage and
+a perfect mutation score do not guarantee correctness.
+
+The results support the proposed TESS approach.
+
+However, TESS has not yet been implemented.
+The recommendations were manually derived.
+
+Further validation is required to establish automated
+detection accuracy, usefulness and academic novelty.

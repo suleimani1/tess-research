@@ -1,0 +1,32 @@
+﻿[
+    {
+        "File":  "validate-username.ts",
+        "BaselineMutants":  16,
+        "ImprovedMutants":  16,
+        "Identical":  true
+    },
+    {
+        "File":  "calculate-age.ts",
+        "BaselineMutants":  2,
+        "ImprovedMutants":  2,
+        "Identical":  true
+    },
+    {
+        "File":  "calculate-discount.ts",
+        "BaselineMutants":  4,
+        "ImprovedMutants":  4,
+        "Identical":  true
+    },
+    {
+        "File":  "calculate-total.ts",
+        "BaselineMutants":  2,
+        "ImprovedMutants":  2,
+        "Identical":  true
+    },
+    {
+        "File":  "has-passed.ts",
+        "BaselineMutants":  5,
+        "ImprovedMutants":  5,
+        "Identical":  true
+    }
+]

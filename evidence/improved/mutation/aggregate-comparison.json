@@ -1,0 +1,8 @@
+﻿{
+    "BaselineDetected":  13,
+    "BaselineValidMutants":  29,
+    "BaselineScore":  44.83,
+    "ImprovedDetected":  29,
+    "ImprovedValidMutants":  29,
+    "ImprovedScore":  100
+}

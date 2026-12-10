@@ -1,0 +1,68 @@
+﻿[
+    {
+        "File":  "validate-username.ts",
+        "BaselineMutants":  16,
+        "ImprovedMutants":  16,
+        "BaselineKilled":  8,
+        "ImprovedKilled":  16,
+        "BaselineScore":  50,
+        "ImprovedScore":  100,
+        "Difference":  50,
+        "Comparable":  true
+    },
+    {
+        "File":  "calculate-age.ts",
+        "BaselineMutants":  2,
+        "ImprovedMutants":  2,
+        "BaselineKilled":  0,
+        "ImprovedKilled":  2,
+        "BaselineScore":  0,
+        "ImprovedScore":  100,
+        "Difference":  100,
+        "Comparable":  true
+    },
+    {
+        "File":  "calculate-discount.ts",
+        "BaselineMutants":  4,
+        "ImprovedMutants":  4,
+        "BaselineKilled":  0,
+        "ImprovedKilled":  4,
+        "BaselineScore":  0,
+        "ImprovedScore":  100,
+        "Difference":  100,
+        "Comparable":  true
+    },
+    {
+        "File":  "calculate-total.ts",
+        "BaselineMutants":  2,
+        "ImprovedMutants":  2,
+        "BaselineKilled":  1,
+        "ImprovedKilled":  2,
+        "BaselineScore":  50,
+        "ImprovedScore":  100,
+        "Difference":  50,
+        "Comparable":  true
+    },
+    {
+        "File":  "has-passed.ts",
+        "BaselineMutants":  5,
+        "ImprovedMutants":  5,
+        "BaselineKilled":  4,
+        "ImprovedKilled":  5,
+        "BaselineScore":  80,
+        "ImprovedScore":  100,
+        "Difference":  20,
+        "Comparable":  true
+    },
+    {
+        "File":  "withdraw.ts",
+        "BaselineMutants":  8,
+        "ImprovedMutants":  14,
+        "BaselineKilled":  8,
+        "ImprovedKilled":  13,
+        "BaselineScore":  100,
+        "ImprovedScore":  92.86,
+        "Difference":  null,
+        "Comparable":  false
+    }
+]
