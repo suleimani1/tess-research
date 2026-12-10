@@ -1,0 +1,92 @@
+﻿[
+    {
+        "name":  "expect-expect",
+        "description":  "enforce having expectation in test body",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/expect-expect.md"
+    },
+    {
+        "name":  "max-expects",
+        "description":  "enforce a maximum number of expect per test",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/max-expects.md"
+    },
+    {
+        "name":  "no-conditional-expect",
+        "description":  "disallow conditional expects",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-conditional-expect.md"
+    },
+    {
+        "name":  "no-restricted-matchers",
+        "description":  "disallow the use of certain matchers",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-restricted-matchers.md"
+    },
+    {
+        "name":  "no-restricted-vi-methods",
+        "description":  "disallow specific `vi.` methods",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-restricted-vi-methods.md"
+    },
+    {
+        "name":  "no-standalone-expect",
+        "description":  "disallow using `expect` outside of `it` or `test` blocks",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-standalone-expect.md"
+    },
+    {
+        "name":  "no-unneeded-async-expect-function",
+        "description":  "Disallow unnecessary async function wrapper for expected promises",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/no-unneeded-async-expect-function.md"
+    },
+    {
+        "name":  "padding-around-expect-groups",
+        "description":  "Enforce padding around `expect` groups",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/padding-around-expect-groups.md"
+    },
+    {
+        "name":  "prefer-comparison-matcher",
+        "description":  "enforce using the built-in comparison matchers",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-comparison-matcher.md"
+    },
+    {
+        "name":  "prefer-equality-matcher",
+        "description":  "enforce using the built-in equality matchers",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-equality-matcher.md"
+    },
+    {
+        "name":  "prefer-expect-assertions",
+        "description":  "enforce using expect assertions instead of callbacks",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-expect-assertions.md"
+    },
+    {
+        "name":  "prefer-expect-resolves",
+        "description":  "enforce using `expect().resolves` over `expect(await ...)` syntax",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-expect-resolves.md"
+    },
+    {
+        "name":  "prefer-expect-type-of",
+        "description":  "enforce using `expect(...).toBeTypeOf(...)` instead of `expect(typeof ...).toBe(...)`",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-expect-type-of.md"
+    },
+    {
+        "name":  "prefer-strict-boolean-matchers",
+        "description":  "enforce using `toBe(true)` and `toBe(false)` over matchers that coerce types to boolean",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-strict-boolean-matchers.md"
+    },
+    {
+        "name":  "prefer-strict-equal",
+        "description":  "enforce strict equal over equal",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-strict-equal.md"
+    },
+    {
+        "name":  "require-awaited-expect-poll",
+        "description":  "ensure that every `expect.poll` call is awaited",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/require-awaited-expect-poll.md"
+    },
+    {
+        "name":  "valid-expect-in-promise",
+        "description":  "require promises that have expectations in their chain to be valid",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-expect-in-promise.md"
+    },
+    {
+        "name":  "valid-expect",
+        "description":  "enforce valid `expect()` usage",
+        "url":  "https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-expect.md"
+    }
+]
